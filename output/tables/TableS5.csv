@@ -1,0 +1,5 @@
+"analysis","term","OR","lo","hi","p","N"
+"Main model (Table 2)","remote_c:post",0.869,0.805,0.938,0.000332,7115
+"In-person interviews only","remote_c:post",0.843,0.752,0.945,0.00351,5748
+"Employees only","remote_c:post",0.85,0.778,0.928,0.000302,6277
+"Occupation and industry controls added","remote_c:post",0.874,0.81,0.944,0.000626,7044

@@ -1,0 +1,7 @@
+"Test","Value"
+"Autonomy interaction differs from the other six (joint Wald)","chi2(6) = 22.1, p = 0.001"
+"Decision-control interaction (std.)","-0.097, p = 0.008"
+"Skill-development interaction (std.)","-0.087, p = 0.004"
+"Decision-control equals skill-development (Wald)","chi2(1) = 0.02, p = 0.90"
+"Job-demands composite reliability (omega)","0.52"
+"CFA fit: CFI / RMSEA / SRMR","0.907 / 0.063 / 0.054"
